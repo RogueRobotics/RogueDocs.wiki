@@ -14,10 +14,10 @@ Below are resources available for the uMMC Serial Data Module.
 
   * [uMMC Product Page](http://www.roguerobotics.com/products/electronics/ummc)
   * [[Online Documentation|ummc-documentation]]
-  * uMMC-200-A1 Schematic - ummc-200-a1-schematic.pdf (Located on Google Drive)
+  * [Schematic](https://drive.google.com/file/d/0BxcFNQX9fJt9ZFFWZkFnVEVKZjg/view)
   * Projects and Examples
     * Projects: TODO
     * Examples: TODO
-  * Firmware - (Located on Google Drive)
+  * [Firmware](https://drive.google.com/folderview?id=0BxcFNQX9fJt9T19ZaHNzRjVLM1k)
 
 tags: `uMMC documentation`
