@@ -6,7 +6,7 @@
 This documentation is for the latest version of firmware (102.08 or newer).
 <hr />
 
-  * [[Features|features]]
+  * [[Features|uMMC-Features]]
   * [[Overview|overview]]
   * [[System Diagram|system_diagram]]
   * [[Interface|interface]]
