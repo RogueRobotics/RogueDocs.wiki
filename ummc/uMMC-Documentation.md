@@ -14,9 +14,9 @@ This documentation is for the latest version of firmware (102.08 or newer).
 # Specifications and Standards
 
   * [[Electrical Characteristics|uMMC-Electrical-Characteristics]]
-  * [[Timing Characteristics|timing_characteristics]]
+  * [[Timing Characteristics|uMMC-Timing-Characteristics]]
   * [[Connections|connections]]
-  * [[Mechanical Drawing|mechanical_drawing]]
+  * [[Mechanical Drawing|uMMC-Mechanical-Drawing]]
 
 # Communications Protocol
 
