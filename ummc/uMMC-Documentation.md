@@ -9,7 +9,7 @@ This documentation is for the latest version of firmware (102.08 or newer).
   * [[Features|uMMC-Features]]
   * [[Overview|uMMC-Overview]]
   * [[System Diagram|uMMC-System-Diagram]]
-  * [[Interface|interface]]
+  * [[Interface|uMMC-Interface]]
 
 # Specifications and Standards
 
