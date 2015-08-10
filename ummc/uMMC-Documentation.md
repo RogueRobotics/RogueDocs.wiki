@@ -20,8 +20,8 @@ This documentation is for the latest version of firmware (102.08 or newer).
 
 # Communications Protocol
 
-  * [[Description|communications_protocol#description]]
-  * [[Command Format|communications_protocol#command_format]]
+  * [[Description|uMMC-Communications-Protocol#description]]
+  * [[Command Format|uMMC-Communications-Protocol#command-format]]
 
 # Settings
 
